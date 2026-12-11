@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" font-family="sans-serif" font-size="13">
+<rect width="640" height="380" fill="white"/>
+<text x="320.0" y="26" text-anchor="middle" font-size="16" font-weight="bold">Spend per customer by group (95% CI)</text>
+<line x1="70" y1="324.0" x2="620" y2="324.0" stroke="#e5e7eb"/>
+<text x="62" y="328.0" text-anchor="end">$0.00</text>
+<line x1="70" y1="268.4" x2="620" y2="268.4" stroke="#e5e7eb"/>
+<text x="62" y="272.4" text-anchor="end">$0.38</text>
+<line x1="70" y1="212.8" x2="620" y2="212.8" stroke="#e5e7eb"/>
+<text x="62" y="216.8" text-anchor="end">$0.77</text>
+<line x1="70" y1="157.2" x2="620" y2="157.2" stroke="#e5e7eb"/>
+<text x="62" y="161.2" text-anchor="end">$1.15</text>
+<line x1="70" y1="101.6" x2="620" y2="101.6" stroke="#e5e7eb"/>
+<text x="62" y="105.6" text-anchor="end">$1.53</text>
+<line x1="70" y1="46.0" x2="620" y2="46.0" stroke="#e5e7eb"/>
+<text x="62" y="50.0" text-anchor="end">$1.91</text>
+<line x1="70" y1="324.0" x2="620" y2="324.0" stroke="#9ca3af"/>
+<rect x="111.3" y="229.1" width="100.8" height="94.9" fill="#2563eb"/>
+<line x1="161.7" y1="205.3" x2="161.7" y2="250.3" stroke="#111827" stroke-width="2"/>
+<line x1="154.7" y1="205.3" x2="168.7" y2="205.3" stroke="#111827" stroke-width="2"/>
+<line x1="154.7" y1="250.3" x2="168.7" y2="250.3" stroke="#111827" stroke-width="2"/>
+<text x="161.7" y="197.3" text-anchor="middle" font-weight="bold">$0.65</text>
+<text x="161.7" y="344" text-anchor="middle">Control</text>
+<rect x="294.6" y="117.3" width="100.8" height="206.7" fill="#2563eb"/>
+<line x1="345.0" y1="82.3" x2="345.0" y2="150.2" stroke="#111827" stroke-width="2"/>
+<line x1="338.0" y1="82.3" x2="352.0" y2="82.3" stroke="#111827" stroke-width="2"/>
+<line x1="338.0" y1="150.2" x2="352.0" y2="150.2" stroke="#111827" stroke-width="2"/>
+<text x="345.0" y="74.3" text-anchor="middle" font-weight="bold">$1.42</text>
+<text x="345.0" y="344" text-anchor="middle">Mens E-Mail</text>
+<rect x="477.9" y="167.5" width="100.8" height="156.5" fill="#2563eb"/>
+<line x1="528.3" y1="137.8" x2="528.3" y2="195.8" stroke="#111827" stroke-width="2"/>
+<line x1="521.3" y1="137.8" x2="535.3" y2="137.8" stroke="#111827" stroke-width="2"/>
+<line x1="521.3" y1="195.8" x2="535.3" y2="195.8" stroke="#111827" stroke-width="2"/>
+<text x="528.3" y="129.8" text-anchor="middle" font-weight="bold">$1.08</text>
+<text x="528.3" y="344" text-anchor="middle">Womens E-Mail</text>
+<text x="18" y="190.0" text-anchor="middle" transform="rotate(-90 18 190.0)">USD per customer</text>
+</svg>
